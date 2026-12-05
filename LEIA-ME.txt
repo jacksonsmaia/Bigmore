@@ -1,0 +1,18 @@
+BigMaia - projeto Android (Jackson S. Maia)
+
+Gerar o APK pelo GitHub (sem instalar nada no computador):
+1. Crie uma conta em github.com e um repositório novo (ex.: bigmaia).
+2. Em "Add file > Upload files", arraste o conteúdo desta pasta e clique
+   em "Commit changes". O navegador costuma pular a pasta oculta .github;
+   se ela não aparecer no repositório, use "Add file > Create new file",
+   digite o nome  .github/workflows/build-apk.yml  e cole o conteúdo do
+   arquivo build-apk.yml (está em .github/workflows nesta pasta).
+3. Abra a aba "Actions": o processo "Gerar APK" roda sozinho (~5 min).
+4. Ao terminar (marca verde), clique nele e baixe "BigMaia-apk".
+5. Descompacte o .zip, passe o app-debug.apk para o celular e instale
+   (permita "instalar apps desconhecidos" quando o Android pedir).
+
+Gerar no computador: abra a pasta no Android Studio e use
+Build > Build APK(s).
+
+Para atualizar o app: troque app/src/main/assets/index.html e gere de novo.
